@@ -1,0 +1,200 @@
+{
+  "comment": "IEEE 9-Bus Test System - Assignment Data",
+  "base_mva": 100,
+  "convergence_tolerance": 1e-4,
+  "buses": [
+    {
+      "bus_id": 1,
+      "type": "slack",
+      "base_kv": 16.5,
+      "voltage_magnitude": 1.04,
+      "voltage_angle": 0.0,
+      "load_mw": 0.0,
+      "load_mvar": 0.0,
+      "gen_mw": 0.0,
+      "gen_voltage_setpoint": 1.04,
+      "gen_mvar_max": 9999.99,
+      "gen_mvar_min": -9999.99
+    },
+    {
+      "bus_id": 2,
+      "type": "PV",
+      "base_kv": 18.0,
+      "voltage_magnitude": 1.025,
+      "voltage_angle": 0.0,
+      "load_mw": 0.0,
+      "load_mvar": 0.0,
+      "gen_mw": 163.0,
+      "gen_voltage_setpoint": 1.025,
+      "gen_mvar_max": 9999.99,
+      "gen_mvar_min": -9999.99
+    },
+    {
+      "bus_id": 3,
+      "type": "PV",
+      "base_kv": 13.8,
+      "voltage_magnitude": 1.025,
+      "voltage_angle": 0.0,
+      "load_mw": 0.0,
+      "load_mvar": 0.0,
+      "gen_mw": 85.0,
+      "gen_voltage_setpoint": 1.025,
+      "gen_mvar_max": 9999.99,
+      "gen_mvar_min": -9999.99
+    },
+    {
+      "bus_id": 4,
+      "type": "PQ",
+      "base_kv": 230.0,
+      "voltage_magnitude": 1.0,
+      "voltage_angle": 0.0,
+      "load_mw": 0.0,
+      "load_mvar": 0.0,
+      "gen_mw": 0.0,
+      "gen_voltage_setpoint": 0.0,
+      "gen_mvar_max": 0.0,
+      "gen_mvar_min": 0.0
+    },
+    {
+      "bus_id": 5,
+      "type": "PQ",
+      "base_kv": 230.0,
+      "voltage_magnitude": 1.0,
+      "voltage_angle": 0.0,
+      "load_mw": 125.0,
+      "load_mvar": 50.0,
+      "gen_mw": 0.0,
+      "gen_voltage_setpoint": 0.0,
+      "gen_mvar_max": 0.0,
+      "gen_mvar_min": 0.0
+    },
+    {
+      "bus_id": 6,
+      "type": "PQ",
+      "base_kv": 230.0,
+      "voltage_magnitude": 1.0,
+      "voltage_angle": 0.0,
+      "load_mw": 90.0,
+      "load_mvar": 30.0,
+      "gen_mw": 0.0,
+      "gen_voltage_setpoint": 0.0,
+      "gen_mvar_max": 0.0,
+      "gen_mvar_min": 0.0
+    },
+    {
+      "bus_id": 7,
+      "type": "PQ",
+      "base_kv": 230.0,
+      "voltage_magnitude": 1.0,
+      "voltage_angle": 0.0,
+      "load_mw": 0.0,
+      "load_mvar": 0.0,
+      "gen_mw": 0.0,
+      "gen_voltage_setpoint": 0.0,
+      "gen_mvar_max": 0.0,
+      "gen_mvar_min": 0.0
+    },
+    {
+      "bus_id": 8,
+      "type": "PQ",
+      "base_kv": 230.0,
+      "voltage_magnitude": 1.0,
+      "voltage_angle": 0.0,
+      "load_mw": 100.0,
+      "load_mvar": 35.0,
+      "gen_mw": 0.0,
+      "gen_voltage_setpoint": 0.0,
+      "gen_mvar_max": 0.0,
+      "gen_mvar_min": 0.0
+    },
+    {
+      "bus_id": 9,
+      "type": "PQ",
+      "base_kv": 230.0,
+      "voltage_magnitude": 1.0,
+      "voltage_angle": 0.0,
+      "load_mw": 0.0,
+      "load_mvar": 0.0,
+      "gen_mw": 0.0,
+      "gen_voltage_setpoint": 0.0,
+      "gen_mvar_max": 0.0,
+      "gen_mvar_min": 0.0
+    }
+  ],
+  "transformers": [
+    {
+      "from_bus": 1,
+      "to_bus": 4,
+      "r_pu": 0.0,
+      "x_pu": 0.0576,
+      "g_pu": 0.0,
+      "b_pu": 0.0
+    },
+    {
+      "from_bus": 2,
+      "to_bus": 7,
+      "r_pu": 0.0,
+      "x_pu": 0.0625,
+      "g_pu": 0.0,
+      "b_pu": 0.0
+    },
+    {
+      "from_bus": 3,
+      "to_bus": 9,
+      "r_pu": 0.0,
+      "x_pu": 0.0586,
+      "g_pu": 0.0,
+      "b_pu": 0.0
+    }
+  ],
+  "lines": [
+    {
+      "from_bus": 4,
+      "to_bus": 5,
+      "r_pu": 0.010000,
+      "x_pu": 0.085000,
+      "g_pu": 0.0,
+      "b_pu": 0.176000
+    },
+    {
+      "from_bus": 4,
+      "to_bus": 6,
+      "r_pu": 0.017000,
+      "x_pu": 0.092000,
+      "g_pu": 0.0,
+      "b_pu": 0.158000
+    },
+    {
+      "from_bus": 5,
+      "to_bus": 7,
+      "r_pu": 0.032000,
+      "x_pu": 0.161000,
+      "g_pu": 0.0,
+      "b_pu": 0.306000
+    },
+    {
+      "from_bus": 6,
+      "to_bus": 9,
+      "r_pu": 0.039000,
+      "x_pu": 0.170000,
+      "g_pu": 0.0,
+      "b_pu": 0.358000
+    },
+    {
+      "from_bus": 7,
+      "to_bus": 8,
+      "r_pu": 0.008500,
+      "x_pu": 0.072000,
+      "g_pu": 0.0,
+      "b_pu": 0.149000
+    },
+    {
+      "from_bus": 8,
+      "to_bus": 9,
+      "r_pu": 0.011900,
+      "x_pu": 0.100800,
+      "g_pu": 0.0,
+      "b_pu": 0.209000
+    }
+  ]
+}
